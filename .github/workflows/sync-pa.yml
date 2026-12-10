@@ -62,7 +62,7 @@ jobs:
         poetry run ruff format --check .
         poetry run mypy .
     - name: Import GPG key
-      uses: crazy-max/ghaction-import-gpg@e89d40939c28e39f97cf32126055eeae86ba74ec # 6.3.0
+      uses: crazy-max/ghaction-import-gpg@a5df6135843fedd691afbe38f541d68ee155b7fb # 7.1.0
       with:
         gpg_private_key: ${{ secrets.PANTHER_BOT_GPG_PRIVATE_KEY }}
         passphrase: ${{ secrets.PANTHER_BOT_GPG_PRIVATE_KEY_PASSPHRASE }}
